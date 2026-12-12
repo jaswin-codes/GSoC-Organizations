@@ -27,17 +27,39 @@ function toggle<T>(values: T[], value: T): T[] {
 }
 
 const filterIcons = {
-  filters: <path d="M3 4h18l-7 8v7l-4 2v-9L3 4Z" />,
-  quick: <path d="m13 2-10 12h9l-1 8 10-12h-9l1-8Z" />,
-  year: (
+  filters: (
+    <path d="M4 4h16a1 1 0 0 1 .8 1.6L14 14v5l-4 2v-7L3.2 5.6A1 1 0 0 1 4 4Z" />
+  ),
+  quick: (
     <>
-      <rect x="4" y="5" width="16" height="16" rx="2" />
-      <path d="M8 3v4m8-4v4M4 11h16" />
+      <path d="m10 4 1.8 5.2L17 11l-5.2 1.8L10 18l-1.8-5.2L3 11l5.2-1.8L10 4Z" />
+      <path d="M19 3v4m-2-2h4m-3 11v4m-2-2h4" />
     </>
   ),
-  categories: <path d="m12 3 9 5-9 5-9-5 9-5Zm-9 9 9 5 9-5M3 16l9 5 9-5" />,
-  technologies: <path d="m8 7-5 5 5 5m8-10 5 5-5 5M14 4l-4 16" />,
-  topics: <path d="M10 3 8 21M16 3l-2 18M4 9h17M3 15h17" />,
+  year: (
+    <>
+      <rect x="3" y="5" width="18" height="16" rx="2" />
+      <path d="M7 3v4m10-4v4M3 10h18m-13 4h1m6 0h1m-8 3h1m6 0h1" />
+    </>
+  ),
+  categories: (
+    <>
+      <path d="m12 3 9 4.5-9 4.5-9-4.5L12 3Z" />
+      <path d="m3 12 9 4.5 9-4.5M3 16.5l9 4.5 9-4.5" />
+    </>
+  ),
+  technologies: (
+    <>
+      <rect x="3" y="4" width="18" height="16" rx="2" />
+      <path d="M3 8h18m-11 3-3 3 3 3m4-6 3 3-3 3" />
+    </>
+  ),
+  topics: (
+    <>
+      <path d="M3 5a2 2 0 0 1 2-2h6a2 2 0 0 1 1.4.6l8 8a2 2 0 0 1 0 2.8l-6 6a2 2 0 0 1-2.8 0l-8-8A2 2 0 0 1 3 11Z" />
+      <circle cx="7.5" cy="7.5" r="1" />
+    </>
+  ),
 };
 
 function FilterIcon({ name }: { name: keyof typeof filterIcons }) {

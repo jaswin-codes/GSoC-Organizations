@@ -564,19 +564,14 @@ html.organization-view-loading .site-loading {
 }
 
 .filter-section-icon {
-  width: 18px;
-  height: 18px;
+  width: 20px;
+  height: 20px;
   flex: 0 0 auto;
   fill: none;
   stroke: currentColor;
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: 2;
-}
-
-.filter-panel-title .filter-section-icon {
-  width: 20px;
-  height: 20px;
 }
 
 .filter-group {
@@ -1134,15 +1129,6 @@ html.organization-view-loading .site-loading {
 }
 
 .category-label {
-  color: var(--blue-dark);
-  font-size: 10px;
-  font-weight: 800;
-  letter-spacing: 0.045em;
-  text-decoration: none;
-  text-transform: uppercase;
-}
-
-.org-card .category-label {
   align-self: flex-start;
   max-width: 100%;
   padding: 2px 7px;
@@ -1151,11 +1137,18 @@ html.organization-view-loading .site-loading {
   background: var(--orange-deep);
   color: #fff;
   font-size: 11px;
+  font-weight: 800;
   letter-spacing: 0.01em;
   line-height: 1.1;
+  text-decoration: none;
   text-transform: none;
   white-space: normal;
   overflow-wrap: anywhere;
+}
+
+a.category-label:hover {
+  color: #fff;
+  text-decoration: underline;
 }
 
 .org-card h2 {

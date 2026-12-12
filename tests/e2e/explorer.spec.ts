@@ -24,7 +24,7 @@ test('publishes canonical discovery metadata', async ({ page, request }) => {
     'GSoC Organizations: Projects & Tech Stacks (2016–2026)',
   );
   await expect(page.getByRole('heading', { level: 1 })).toHaveText(
-    'Google Summer of Code Organizations',
+    'GSoC Organizations',
   );
   await expect(page.locator('meta[name="twitter:card"]')).toHaveAttribute(
     'content',
