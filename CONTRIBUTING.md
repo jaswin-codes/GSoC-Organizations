@@ -116,7 +116,8 @@ claim assignments remain unchanged.
 }
 ```
 
-Supported host values are `GitHub`, `GitLab`, `Codeberg`, `SourceHut`, and
+Supported host values are `GitHub`, `GitLab`, `Codeberg`, `SourceHut`, `Bitbucket`,
+`Subversion`, and
 `Self-hosted Git`. Use the actual UTC review date for `lastChecked`. Umbrella
 organizations may require multiple repository entries.
 

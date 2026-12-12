@@ -5469,5 +5469,655 @@
     ],
     "organizationProfile": "https://github.com/ArchC",
     "source": "manual"
+  },
+  "BRL-CAD": {
+    "repositories": [
+      {
+        "label": "BRL-CAD source",
+        "url": "https://github.com/BRL-CAD/brlcad",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/BRL-CAD",
+    "source": "manual"
+  },
+  "C2SI": {
+    "repositories": [
+      {
+        "label": "C2SI project repositories",
+        "url": "https://github.com/c2siorg",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/c2siorg",
+    "source": "manual"
+  },
+  "Data for the Common Good": {
+    "repositories": [
+      {
+        "label": "Data for the Common Good project repositories",
+        "url": "https://github.com/chicagopcdc",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/chicagopcdc",
+    "source": "manual"
+  },
+  "Eclipse Foundation": {
+    "repositories": [
+      {
+        "label": "Eclipse project repositories",
+        "url": "https://gitlab.eclipse.org/eclipse",
+        "host": "Self-hosted Git",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://gitlab.eclipse.org/eclipse",
+    "source": "manual"
+  },
+  "FOSSASIA": {
+    "repositories": [
+      {
+        "label": "FOSSASIA project repositories",
+        "url": "https://github.com/fossasia",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/fossasia",
+    "source": "manual"
+  },
+  "Genome Assembly and Annotation": {
+    "repositories": [
+      {
+        "label": "EMBL-EBI GSoC project repositories",
+        "url": "https://github.com/EMBLEBIGSOC",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/EMBLEBIGSOC",
+    "source": "manual"
+  },
+  "Haiku": {
+    "repositories": [
+      {
+        "label": "Haiku source mirror",
+        "url": "https://github.com/haiku/haiku",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/haiku",
+    "source": "manual"
+  },
+  "Haskell.org": {
+    "repositories": [
+      {
+        "label": "Haskell project repositories",
+        "url": "https://github.com/haskell",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/haskell",
+    "source": "manual"
+  },
+  "HumanAI": {
+    "repositories": [
+      {
+        "label": "HumanAI project repositories",
+        "url": "https://github.com/humanai-foundation",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/humanai-foundation",
+    "source": "manual"
+  },
+  "Internet Archive": {
+    "repositories": [
+      {
+        "label": "Internet Archive project repositories",
+        "url": "https://github.com/internetarchive",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/internetarchive",
+    "source": "manual"
+  },
+  "JBoss Community": {
+    "repositories": [
+      {
+        "label": "JBoss community repositories",
+        "url": "https://github.com/jboss",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/jboss",
+    "source": "manual"
+  },
+  "KolibriOS Project Team": {
+    "repositories": [
+      {
+        "label": "KolibriOS official source mirror",
+        "url": "https://github.com/KolibriOS/kolibrios",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/KolibriOS",
+    "source": "manual"
+  },
+  "LibreCube Initiative": {
+    "repositories": [
+      {
+        "label": "LibreCube project repositories",
+        "url": "https://gitlab.com/librecube",
+        "host": "GitLab",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://gitlab.com/librecube",
+    "source": "manual"
+  },
+  "MalariaGEN": {
+    "repositories": [
+      {
+        "label": "MalariaGEN project repositories",
+        "url": "https://github.com/malariagen",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/malariagen",
+    "source": "manual"
+  },
+  "MetaBrainz Foundation Inc": {
+    "repositories": [
+      {
+        "label": "MetaBrainz project repositories",
+        "url": "https://github.com/metabrainz",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/metabrainz",
+    "source": "manual"
+  },
+  "Open Genome Informatics": {
+    "repositories": [
+      {
+        "label": "GMOD project repositories",
+        "url": "https://github.com/GMOD",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/GMOD",
+    "source": "manual"
+  },
+  "Open Science Initiative for Perfusion Imaging": {
+    "repositories": [
+      {
+        "label": "OSIPI project repositories",
+        "url": "https://github.com/OSIPI",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/OSIPI",
+    "source": "manual"
+  },
+  "PostgreSQL": {
+    "repositories": [
+      {
+        "label": "PostgreSQL source",
+        "url": "https://git.postgresql.org/gitweb/?p=postgresql.git",
+        "host": "Self-hosted Git",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://git.postgresql.org/gitweb/?p=postgresql.git",
+    "source": "manual"
+  },
+  "R project for statistical computing": {
+    "repositories": [
+      {
+        "label": "R source repository",
+        "url": "https://svn.r-project.org/R/",
+        "host": "Subversion",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://svn.r-project.org/R/",
+    "source": "manual"
+  },
+  "RTEMS Project": {
+    "repositories": [
+      {
+        "label": "RTEMS source",
+        "url": "https://gitlab.rtems.org/rtems/rtos/rtems",
+        "host": "Self-hosted Git",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://gitlab.rtems.org/rtems/rtos/rtems",
+    "source": "manual"
+  },
+  "Submitty": {
+    "repositories": [
+      {
+        "label": "Submitty project repositories",
+        "url": "https://github.com/Submitty",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/Submitty",
+    "source": "manual"
+  },
+  "The NetBSD Foundation": {
+    "repositories": [
+      {
+        "label": "NetBSD source mirror",
+        "url": "https://github.com/NetBSD/src",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/NetBSD",
+    "source": "manual"
+  },
+  "UC OSPO": {
+    "repositories": [
+      {
+        "label": "UC OSPO program repositories",
+        "url": "https://github.com/ucsc-ospo",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/ucsc-ospo",
+    "source": "manual"
+  },
+  "United Nations Office of Information Communication Technology": {
+    "repositories": [
+      {
+        "label": "UN OICT project repositories",
+        "url": "https://opensource.unicc.org/un/unoict",
+        "host": "Self-hosted Git",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://opensource.unicc.org/un/unoict",
+    "source": "manual"
+  },
+  "MBDyn": {
+    "repositories": [
+      {
+        "label": "MBDyn source",
+        "url": "https://public.gitlab.polimi.it/DAER/mbdyn",
+        "host": "Self-hosted Git",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://public.gitlab.polimi.it/DAER/mbdyn",
+    "source": "manual"
+  },
+  "PAL Robotics": {
+    "repositories": [
+      {
+        "label": "PAL Robotics project repositories",
+        "url": "https://github.com/pal-robotics",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/pal-robotics",
+    "source": "manual"
+  },
+  "Society for Arts and Technology (SAT)": {
+    "repositories": [
+      {
+        "label": "SAT project repositories",
+        "url": "https://gitlab.com/sat-mtl",
+        "host": "GitLab",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://gitlab.com/sat-mtl",
+    "source": "manual"
+  },
+  "Software and Computational Systems Lab at LMU Munich": {
+    "repositories": [
+      {
+        "label": "SoSy-Lab project repositories",
+        "url": "https://gitlab.com/sosy-lab",
+        "host": "GitLab",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://gitlab.com/sosy-lab",
+    "source": "manual"
+  },
+  "Wellcome Sanger Tree of Life": {
+    "repositories": [
+      {
+        "label": "Sanger Tree of Life repositories",
+        "url": "https://github.com/sanger-tol",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/sanger-tol",
+    "source": "manual"
+  },
+  "DatenLord": {
+    "repositories": [
+      {
+        "label": "DatenLord project repositories",
+        "url": "https://github.com/datenlord",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/datenlord",
+    "source": "manual"
+  },
+  "Postman": {
+    "repositories": [
+      {
+        "label": "Postman Open Technologies project repositories",
+        "url": "https://github.com/postman-open-technologies",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/postman-open-technologies",
+    "source": "manual"
+  },
+  "XMPP Standards Foundation": {
+    "repositories": [
+      {
+        "label": "XMPP Standards Foundation repositories",
+        "url": "https://github.com/xsf",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/xsf",
+    "source": "manual"
+  },
+  "Mayor's Office of New Urban Mechanics": {
+    "repositories": [
+      {
+        "label": "New Urban Mechanics project repositories",
+        "url": "https://github.com/monum",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/monum",
+    "source": "manual"
+  },
+  "Jenkins X": {
+    "repositories": [
+      {
+        "label": "Jenkins X project repositories",
+        "url": "https://github.com/jenkins-x",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/jenkins-x",
+    "source": "manual"
+  },
+  "Kodi": {
+    "repositories": [
+      {
+        "label": "Kodi source",
+        "url": "https://github.com/xbmc/xbmc",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/xbmc",
+    "source": "manual"
+  },
+  "Open Bioinformatics Foundation (OBF)": {
+    "repositories": [
+      {
+        "label": "Open Bioinformatics Foundation project repositories",
+        "url": "https://github.com/OBF",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/OBF",
+    "source": "manual"
+  },
+  "Xfce": {
+    "repositories": [
+      {
+        "label": "Xfce project repositories",
+        "url": "https://gitlab.xfce.org/xfce",
+        "host": "Self-hosted Git",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://gitlab.xfce.org/xfce",
+    "source": "manual"
+  },
+  "Bench-Routes": {
+    "repositories": [
+      {
+        "label": "Bench-Routes source",
+        "url": "https://github.com/bench-routes/bench-routes",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/bench-routes",
+    "source": "manual"
+  },
+  "Center for Research in Open Source Software, UC Santa Cruz": {
+    "repositories": [
+      {
+        "label": "UC Santa Cruz CROSS project repositories",
+        "url": "https://github.com/uccross",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/uccross",
+    "source": "manual"
+  },
+  "coala": {
+    "repositories": [
+      {
+        "label": "coala source",
+        "url": "https://github.com/coala/coala",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/coala",
+    "source": "manual"
+  },
+  "Continuous Delivery Foundation": {
+    "repositories": [
+      {
+        "label": "Continuous Delivery Foundation repositories",
+        "url": "https://github.com/cdfoundation",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/cdfoundation",
+    "source": "manual"
+  },
+  "DeepPavlov": {
+    "repositories": [
+      {
+        "label": "DeepPavlov source",
+        "url": "https://github.com/deeppavlov/DeepPavlov",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/deeppavlov",
+    "source": "manual"
+  },
+  "FrameNet Brasil (UFJF)": {
+    "repositories": [
+      {
+        "label": "FrameNet Brasil project repositories",
+        "url": "https://github.com/FrameNetBrasil",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/FrameNetBrasil",
+    "source": "manual"
+  },
+  "MapAction": {
+    "repositories": [
+      {
+        "label": "MapAction project repositories",
+        "url": "https://github.com/mapaction",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/mapaction",
+    "source": "manual"
+  },
+  "Mayor's Office of New Urban Mechanics (City of Boston)": {
+    "repositories": [
+      {
+        "label": "New Urban Mechanics project repositories",
+        "url": "https://github.com/monum",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/monum",
+    "source": "manual"
+  },
+  "Media Cloud": {
+    "repositories": [
+      {
+        "label": "Media Cloud project repositories",
+        "url": "https://github.com/mediacloud",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/mediacloud",
+    "source": "manual"
+  },
+  "Institut für Angewandte Informatik (InfAI) e.V.": {
+    "repositories": [
+      {
+        "label": "Getaviz source for InfAI GSoC",
+        "url": "https://github.com/softvis-research/Getaviz",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/softvis-research",
+    "source": "manual"
+  },
+  "OpenSIPS": {
+    "repositories": [
+      {
+        "label": "OpenSIPS source",
+        "url": "https://github.com/OpenSIPS/opensips",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/OpenSIPS",
+    "source": "manual"
+  },
+  "CVXPY": {
+    "repositories": [
+      {
+        "label": "CVXPY source",
+        "url": "https://github.com/cvxpy/cvxpy",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/cvxpy",
+    "source": "manual"
+  },
+  "dbpediaspotlight": {
+    "repositories": [
+      {
+        "label": "DBpedia Spotlight project repositories",
+        "url": "https://github.com/dbpedia-spotlight",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/dbpedia-spotlight",
+    "source": "manual"
   }
 }

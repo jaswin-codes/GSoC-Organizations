@@ -28,7 +28,8 @@ unless an explicit, primary-source identity review establishes continuity.
 }
 ```
 
-Supported host labels are `GitHub`, `GitLab`, `Codeberg`, `SourceHut`, and `Self-hosted Git`.
+Supported host labels are `GitHub`, `GitLab`, `Codeberg`, `SourceHut`, `Bitbucket`,
+`Subversion`, and `Self-hosted Git`.
 
 Edit the curated JSON file and run `npm run validate`. The ignored
 `api/repository-links.json` and `src/data/organizations.json` files are generated

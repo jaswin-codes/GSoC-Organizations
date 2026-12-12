@@ -11,6 +11,8 @@ const supportedHosts = new Set([
   'Codeberg',
   'SourceHut',
   'Self-hosted Git',
+  'Bitbucket',
+  'Subversion',
 ]);
 const network = process.argv.includes('--network');
 
