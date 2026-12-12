@@ -6193,6 +6193,13 @@
         "host": "GitHub",
         "verified": true,
         "lastChecked": "2026-12-12"
+      },
+      {
+        "label": "Keras source",
+        "url": "https://github.com/keras-team/keras",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
       }
     ],
     "organizationProfile": "https://github.com/jax-ml",
@@ -6242,6 +6249,13 @@
       {
         "label": "MZmine source",
         "url": "https://github.com/mzmine/mzmine",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      },
+      {
+        "label": "MS-DIAL source",
+        "url": "https://github.com/systemsomicslab/MsdialWorkbench",
         "host": "GitHub",
         "verified": true,
         "lastChecked": "2026-12-12"
@@ -6768,6 +6782,540 @@
       }
     ],
     "organizationProfile": "https://github.com/GENIVI",
+    "source": "manual"
+  },
+  "illumos.org": {
+    "repositories": [
+      {
+        "label": "illumos source",
+        "url": "https://github.com/illumos/illumos-gate",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/illumos",
+    "source": "manual"
+  },
+  "Mono Project": {
+    "repositories": [
+      {
+        "label": "Mono runtime source",
+        "url": "https://github.com/mono/mono",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/mono",
+    "source": "manual"
+  },
+  "Nmap Security Scanner": {
+    "repositories": [
+      {
+        "label": "Nmap official source mirror",
+        "url": "https://github.com/nmap/nmap",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/nmap",
+    "source": "manual"
+  },
+  "Physical Web Project": {
+    "repositories": [
+      {
+        "label": "Physical Web source",
+        "url": "https://github.com/google/physical-web",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/google",
+    "source": "manual"
+  },
+  "Sigmah": {
+    "repositories": [
+      {
+        "label": "Sigmah source",
+        "url": "https://github.com/sigmah-dev/sigmah",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/sigmah-dev",
+    "source": "manual"
+  },
+  "WorldBrain - Verifying the Internet with Science": {
+    "repositories": [
+      {
+        "label": "WorldBrain Memex source",
+        "url": "https://github.com/WorldBrain/Memex",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/WorldBrain",
+    "source": "manual"
+  },
+  "Xen Project": {
+    "repositories": [
+      {
+        "label": "Xen official source mirror",
+        "url": "https://github.com/xen-project/xen",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/xen-project",
+    "source": "manual"
+  },
+  "Indic Project": {
+    "repositories": [
+      {
+        "label": "Swathanthra Malayalam Computing project repositories",
+        "url": "https://gitlab.com/smc",
+        "host": "GitLab",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://gitlab.com/smc",
+    "source": "manual"
+  },
+  "Peragro": {
+    "repositories": [
+      {
+        "label": "Peragro source",
+        "url": "https://github.com/peragro/peragro",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/peragro",
+    "source": "manual"
+  },
+  "Scilab Enterprises": {
+    "repositories": [
+      {
+        "label": "Scilab source",
+        "url": "https://gitlab.com/scilab/scilab",
+        "host": "GitLab",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://gitlab.com/scilab/scilab",
+    "source": "manual"
+  },
+  "Soletta Project": {
+    "repositories": [
+      {
+        "label": "Soletta source",
+        "url": "https://github.com/solettaproject/soletta",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/solettaproject",
+    "source": "manual"
+  },
+  "Timelab Technologies Ltd.": {
+    "repositories": [
+      {
+        "label": "Stingray and DAVE repositories for Timelab GSoC",
+        "url": "https://github.com/StingraySoftware",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/StingraySoftware",
+    "source": "manual"
+  },
+  "Wayland": {
+    "repositories": [
+      {
+        "label": "Wayland source",
+        "url": "https://gitlab.freedesktop.org/wayland/wayland",
+        "host": "Self-hosted Git",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://gitlab.freedesktop.org/wayland/wayland",
+    "source": "manual"
+  },
+  "OpenAFS": {
+    "repositories": [
+      {
+        "label": "OpenAFS official source mirror",
+        "url": "https://github.com/openafs/openafs",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/openafs",
+    "source": "manual"
+  },
+  "The Tor Project": {
+    "repositories": [
+      {
+        "label": "Tor Project GitLab repositories",
+        "url": "https://gitlab.torproject.org/tpo",
+        "host": "Self-hosted Git",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://gitlab.torproject.org/tpo",
+    "source": "manual"
+  },
+  "Purr Data": {
+    "repositories": [
+      {
+        "label": "Purr Data maintainer source mirror",
+        "url": "https://github.com/agraef/purr-data",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/agraef",
+    "source": "manual"
+  },
+  "libcamera": {
+    "repositories": [
+      {
+        "label": "libcamera source",
+        "url": "https://gitlab.freedesktop.org/camera/libcamera",
+        "host": "Self-hosted Git",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://gitlab.freedesktop.org/camera/libcamera",
+    "source": "manual"
+  },
+  "X.Org Foundation": {
+    "repositories": [
+      {
+        "label": "X.Org project repositories",
+        "url": "https://gitlab.freedesktop.org/xorg",
+        "host": "Self-hosted Git",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://gitlab.freedesktop.org/xorg",
+    "source": "manual"
+  },
+  "LEAP Encryption Access Project": {
+    "repositories": [
+      {
+        "label": "LEAP Encryption Access Project repositories",
+        "url": "https://github.com/leapcode",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/leapcode",
+    "source": "manual"
+  },
+  "Monado": {
+    "repositories": [
+      {
+        "label": "Monado source",
+        "url": "https://gitlab.freedesktop.org/monado/monado",
+        "host": "Self-hosted Git",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://gitlab.freedesktop.org/monado/monado",
+    "source": "manual"
+  },
+  "CASTOR": {
+    "repositories": [
+      {
+        "label": "KTH CASTOR project repositories",
+        "url": "https://github.com/castor-software",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/castor-software",
+    "source": "manual"
+  },
+  "xrdesktop": {
+    "repositories": [
+      {
+        "label": "xrdesktop source",
+        "url": "https://gitlab.freedesktop.org/xrdesktop/xrdesktop",
+        "host": "Self-hosted Git",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://gitlab.freedesktop.org/xrdesktop/xrdesktop",
+    "source": "manual"
+  },
+  "API Client Tools at Google": {
+    "repositories": [
+      {
+        "label": "Google API Client Tools repositories",
+        "url": "https://github.com/googleapis",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/googleapis",
+    "source": "manual"
+  },
+  "Canadian Center for Computational Genomics": {
+    "repositories": [
+      {
+        "label": "C3G project repositories",
+        "url": "https://github.com/c3g",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/c3g",
+    "source": "manual"
+  },
+  "GENIVI Alliance": {
+    "repositories": [
+      {
+        "label": "COVESA repositories for GENIVI Alliance",
+        "url": "https://github.com/COVESA",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/COVESA",
+    "source": "manual"
+  },
+  "Netfilter project": {
+    "repositories": [
+      {
+        "label": "Netfilter nftables source mirror",
+        "url": "https://repo.or.cz/nftables.git",
+        "host": "Self-hosted Git",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://repo.or.cz/nftables.git",
+    "source": "manual"
+  },
+  "The Perl Foundation": {
+    "repositories": [
+      {
+        "label": "Raku project repositories",
+        "url": "https://github.com/Raku",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/Raku",
+    "source": "manual"
+  },
+  "Institute for Artificial Intelligence": {
+    "repositories": [
+      {
+        "label": "University of Bremen Institute for Artificial Intelligence repositories",
+        "url": "https://github.com/code-iai",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/code-iai",
+    "source": "manual"
+  },
+  "Pocket Science Lab": {
+    "repositories": [
+      {
+        "label": "Pocket Science Lab app source",
+        "url": "https://github.com/fossasia/pslab-app",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      },
+      {
+        "label": "PSLab Python library",
+        "url": "https://github.com/fossasia/pslab-python",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/fossasia",
+    "source": "manual"
+  },
+  "Polly Labs": {
+    "repositories": [
+      {
+        "label": "LLVM monorepo containing Polly",
+        "url": "https://github.com/llvm/llvm-project",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/llvm",
+    "source": "manual"
+  },
+  "Stemformatics": {
+    "repositories": [
+      {
+        "label": "Stemformatics API source",
+        "url": "https://github.com/wellslab/s4m-api",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      },
+      {
+        "label": "Stemformatics UI source",
+        "url": "https://github.com/wellslab/s4m-ui",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/wellslab",
+    "source": "manual"
+  },
+  "Copyleft Games": {
+    "repositories": [
+      {
+        "label": "Copyleft Games repositories",
+        "url": "https://gitlab.com/copyleft-games",
+        "host": "GitLab",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://gitlab.com/copyleft-games",
+    "source": "manual"
+  },
+  "Open Detection": {
+    "repositories": [
+      {
+        "label": "OpenDetection upstream",
+        "url": "https://github.com/krips89/opendetection",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/krips89",
+    "source": "manual"
+  },
+  "Urban Energy Systems Laboratory, Empa": {
+    "repositories": [
+      {
+        "label": "Empa Urban Energy Systems Lab repositories",
+        "url": "https://github.com/uesl-empa",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/uesl-empa",
+    "source": "manual"
+  },
+  "WSO2": {
+    "repositories": [
+      {
+        "label": "WSO2 project repositories",
+        "url": "https://github.com/wso2",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/wso2",
+    "source": "manual"
+  },
+  "Canadian Centre for Computational Genomics (C3G) - Montreal node": {
+    "repositories": [
+      {
+        "label": "C3G Montreal node project repositories",
+        "url": "https://github.com/c3g",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/c3g",
+    "source": "manual"
+  },
+  "CERN SFT": {
+    "repositories": [
+      {
+        "label": "CERN SFT GitLab repositories",
+        "url": "https://gitlab.cern.ch/sft",
+        "host": "Self-hosted Git",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://gitlab.cern.ch/sft",
+    "source": "manual"
+  },
+  "VideoLAN / VLMC Project": {
+    "repositories": [
+      {
+        "label": "VideoLAN Movie Creator source",
+        "url": "https://code.videolan.org/videolan/vlmc",
+        "host": "Self-hosted Git",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://code.videolan.org/videolan/vlmc",
+    "source": "manual"
+  },
+  "Digital Impact Alliance (DIAL) at UN Foundation": {
+    "repositories": [
+      {
+        "label": "Digital Impact Alliance project repositories",
+        "url": "https://gitlab.com/dial",
+        "host": "GitLab",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://gitlab.com/dial",
+    "source": "manual"
+  },
+  "OW2": {
+    "repositories": [
+      {
+        "label": "OW2 public project repositories",
+        "url": "https://git.ow2.org/explore/projects/active",
+        "host": "Self-hosted Git",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://git.ow2.org/explore/projects/active",
     "source": "manual"
   }
 }
