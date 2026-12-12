@@ -6119,5 +6119,655 @@
     ],
     "organizationProfile": "https://github.com/dbpedia-spotlight",
     "source": "manual"
+  },
+  "GNU Compiler Collection (GCC)": {
+    "repositories": [
+      {
+        "label": "GCC official source mirror",
+        "url": "https://github.com/gcc-mirror/gcc",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/gcc-mirror",
+    "source": "manual"
+  },
+  "GNU Image Manipulation Program": {
+    "repositories": [
+      {
+        "label": "GIMP official source mirror",
+        "url": "https://github.com/GNOME/gimp",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/GNOME",
+    "source": "manual"
+  },
+  "LibreOffice": {
+    "repositories": [
+      {
+        "label": "LibreOffice core source mirror",
+        "url": "https://github.com/LibreOffice/core",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/LibreOffice",
+    "source": "manual"
+  },
+  "The Linux Foundation": {
+    "repositories": [
+      {
+        "label": "Linux Foundation repositories",
+        "url": "https://github.com/linuxfoundation",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/linuxfoundation",
+    "source": "manual"
+  },
+  "Wikimedia Foundation": {
+    "repositories": [
+      {
+        "label": "Wikimedia project repositories",
+        "url": "https://github.com/wikimedia",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/wikimedia",
+    "source": "manual"
+  },
+  "JAX and Keras": {
+    "repositories": [
+      {
+        "label": "JAX source",
+        "url": "https://github.com/jax-ml/jax",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/jax-ml",
+    "source": "manual"
+  },
+  "LAPPIS": {
+    "repositories": [
+      {
+        "label": "LAPPIS laboratory repositories",
+        "url": "https://gitlab.com/lappis",
+        "host": "GitLab",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://gitlab.com/lappis",
+    "source": "manual"
+  },
+  "MoveIt": {
+    "repositories": [
+      {
+        "label": "MoveIt project repositories",
+        "url": "https://github.com/moveit",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/moveit",
+    "source": "manual"
+  },
+  "Ivy (lets-unify.ai)": {
+    "repositories": [
+      {
+        "label": "Ivy source",
+        "url": "https://github.com/djl11/ivy",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/djl11",
+    "source": "manual"
+  },
+  "MZmine and MS-DIAL": {
+    "repositories": [
+      {
+        "label": "MZmine source",
+        "url": "https://github.com/mzmine/mzmine",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/mzmine",
+    "source": "manual"
+  },
+  "Pitivi": {
+    "repositories": [
+      {
+        "label": "Pitivi official source mirror",
+        "url": "https://github.com/GNOME/pitivi",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/GNOME",
+    "source": "manual"
+  },
+  "Flashrom": {
+    "repositories": [
+      {
+        "label": "Flashrom source mirror",
+        "url": "https://github.com/flashrom/flashrom",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/flashrom",
+    "source": "manual"
+  },
+  "Forschungszentrum Jülich": {
+    "repositories": [
+      {
+        "label": "Jülich Supercomputing Centre repositories",
+        "url": "https://github.com/FZJ-JSC",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/FZJ-JSC",
+    "source": "manual"
+  },
+  "Intel Video and Audio for Linux": {
+    "repositories": [
+      {
+        "label": "Intel libXCam source",
+        "url": "https://github.com/intel/libxcam",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/intel",
+    "source": "manual"
+  },
+  "Responsible AI and Human Centred Technology": {
+    "repositories": [
+      {
+        "label": "Learning Interpretability Tool source",
+        "url": "https://github.com/PAIR-code/lit",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/PAIR-code",
+    "source": "manual"
+  },
+  "Software Heritage": {
+    "repositories": [
+      {
+        "label": "Software Heritage repositories",
+        "url": "https://github.com/SoftwareHeritage",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/SoftwareHeritage",
+    "source": "manual"
+  },
+  "AerospaceResearch.net": {
+    "repositories": [
+      {
+        "label": "AerospaceResearch.net project repositories",
+        "url": "https://github.com/aerospaceresearch",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/aerospaceresearch",
+    "source": "manual"
+  },
+  "Hydra Ecosystem": {
+    "repositories": [
+      {
+        "label": "Hydra Ecosystem project repositories",
+        "url": "https://github.com/HTTP-APIs",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/HTTP-APIs",
+    "source": "manual"
+  },
+  "Pidgin Instant Messenger": {
+    "repositories": [
+      {
+        "label": "Pidgin source mirror",
+        "url": "https://github.com/pidgin/pidgin",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/pidgin",
+    "source": "manual"
+  },
+  "Plan 9 Foundation": {
+    "repositories": [
+      {
+        "label": "Plan 9 historical source",
+        "url": "https://github.com/plan9foundation/plan9",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/plan9foundation",
+    "source": "manual"
+  },
+  "Project WikiLoop": {
+    "repositories": [
+      {
+        "label": "WikiLoop DoubleCheck source",
+        "url": "https://github.com/google/wikiloop-doublecheck",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/google",
+    "source": "manual"
+  },
+  "Samba": {
+    "repositories": [
+      {
+        "label": "Samba source",
+        "url": "https://gitlab.com/samba-team/samba",
+        "host": "GitLab",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://gitlab.com/samba-team/samba",
+    "source": "manual"
+  },
+  "Xiph.Org Foundation": {
+    "repositories": [
+      {
+        "label": "Xiph.Org Foundation project repositories",
+        "url": "https://github.com/xiph",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/xiph",
+    "source": "manual"
+  },
+  "Amahi": {
+    "repositories": [
+      {
+        "label": "Amahi project repositories",
+        "url": "https://github.com/amahi",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/amahi",
+    "source": "manual"
+  },
+  "Intel Media And Audio For Linux": {
+    "repositories": [
+      {
+        "label": "Intel media-driver source",
+        "url": "https://github.com/intel/media-driver",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/intel",
+    "source": "manual"
+  },
+  "The Wine Project": {
+    "repositories": [
+      {
+        "label": "Wine source mirror",
+        "url": "https://github.com/wine-mirror/wine",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/wine-mirror",
+    "source": "manual"
+  },
+  "Xapian Search Engine Library": {
+    "repositories": [
+      {
+        "label": "Xapian source mirror",
+        "url": "https://github.com/xapian/xapian",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/xapian",
+    "source": "manual"
+  },
+  "Berkman Klein Center for Internet and Society": {
+    "repositories": [
+      {
+        "label": "Berkman Klein Center project repositories",
+        "url": "https://github.com/berkmancenter",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/berkmancenter",
+    "source": "manual"
+  },
+  "CBMI@UTHSC": {
+    "repositories": [
+      {
+        "label": "CBMI@UTHSC project repositories",
+        "url": "https://github.com/cbmi-uthsc",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/cbmi-uthsc",
+    "source": "manual"
+  },
+  "CLiPS, University of Antwerp": {
+    "repositories": [
+      {
+        "label": "CLiPS research group repositories",
+        "url": "https://github.com/clips",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/clips",
+    "source": "manual"
+  },
+  "Computational Biology @ University of Nebraska-Lincoln": {
+    "repositories": [
+      {
+        "label": "Helikar Lab project repositories",
+        "url": "https://github.com/HelikarLab",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/HelikarLab",
+    "source": "manual"
+  },
+  "InterMine": {
+    "repositories": [
+      {
+        "label": "InterMine project repositories",
+        "url": "https://github.com/intermine",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/intermine",
+    "source": "manual"
+  },
+  "Internet Systems Consortium": {
+    "repositories": [
+      {
+        "label": "Internet Systems Consortium repositories",
+        "url": "https://github.com/isc-projects",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/isc-projects",
+    "source": "manual"
+  },
+  "KNIME": {
+    "repositories": [
+      {
+        "label": "KNIME project repositories",
+        "url": "https://bitbucket.org/KNIME/workspace/repositories/",
+        "host": "Bitbucket",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://bitbucket.org/KNIME/workspace/repositories/",
+    "source": "manual"
+  },
+  "Open Data Kit": {
+    "repositories": [
+      {
+        "label": "Open Data Kit project repositories",
+        "url": "https://github.com/getodk",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/getodk",
+    "source": "manual"
+  },
+  "Tungsten Fabric": {
+    "repositories": [
+      {
+        "label": "Tungsten Fabric project repositories",
+        "url": "https://github.com/tungstenfabric",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/tungstenfabric",
+    "source": "manual"
+  },
+  "Cuneiform Digital Library Initiative": {
+    "repositories": [
+      {
+        "label": "CDLI project repositories",
+        "url": "https://github.com/cdli-gh",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/cdli-gh",
+    "source": "manual"
+  },
+  "Open States": {
+    "repositories": [
+      {
+        "label": "Open States project repositories",
+        "url": "https://github.com/openstates",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/openstates",
+    "source": "manual"
+  },
+  "OpnTec": {
+    "repositories": [
+      {
+        "label": "OpnTec project repositories",
+        "url": "https://github.com/OpnTec",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/OpnTec",
+    "source": "manual"
+  },
+  "P2PSP.org": {
+    "repositories": [
+      {
+        "label": "P2PSP core source",
+        "url": "https://github.com/P2PSP/core",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/P2PSP",
+    "source": "manual"
+  },
+  "phpBB Forum Software": {
+    "repositories": [
+      {
+        "label": "phpBB source",
+        "url": "https://github.com/phpbb/phpbb",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/phpbb",
+    "source": "manual"
+  },
+  "Python HYDRA": {
+    "repositories": [
+      {
+        "label": "Hydra project repositories for Python HYDRA",
+        "url": "https://github.com/HTTP-APIs",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/HTTP-APIs",
+    "source": "manual"
+  },
+  "Quill.org": {
+    "repositories": [
+      {
+        "label": "Quill.org project repositories",
+        "url": "https://github.com/empirical-org",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/empirical-org",
+    "source": "manual"
+  },
+  "Space @ Virginia Tech": {
+    "repositories": [
+      {
+        "label": "Virginia Tech SuperDARN repositories",
+        "url": "https://github.com/vtsuperdarn",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/vtsuperdarn",
+    "source": "manual"
+  },
+  "Stony Brook University Biomedical Informatics": {
+    "repositories": [
+      {
+        "label": "Stony Brook Biomedical Informatics project repositories",
+        "url": "https://github.com/sbu-bmi",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/sbu-bmi",
+    "source": "manual"
+  },
+  "Systers Community": {
+    "repositories": [
+      {
+        "label": "Systers and AnitaB.org project repositories",
+        "url": "https://github.com/anitab-org",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/anitab-org",
+    "source": "manual"
+  },
+  "The Qt Project": {
+    "repositories": [
+      {
+        "label": "Qt source supermodule",
+        "url": "https://code.qt.io/cgit/qt/qt5.git/",
+        "host": "Self-hosted Git",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://code.qt.io/cgit/qt/qt5.git/",
+    "source": "manual"
+  },
+  "Cadasta": {
+    "repositories": [
+      {
+        "label": "Cadasta project repositories",
+        "url": "https://github.com/Cadasta",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/Cadasta",
+    "source": "manual"
+  },
+  "Environmental Data And Governance Initiative": {
+    "repositories": [
+      {
+        "label": "Environmental Data and Governance Initiative repositories",
+        "url": "https://github.com/edgi-govdata-archiving",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/edgi-govdata-archiving",
+    "source": "manual"
+  },
+  "GENIVI Development Platform": {
+    "repositories": [
+      {
+        "label": "GENIVI Development Platform source",
+        "url": "https://github.com/GENIVI/genivi-dev-platform",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-12"
+      }
+    ],
+    "organizationProfile": "https://github.com/GENIVI",
+    "source": "manual"
   }
 }
