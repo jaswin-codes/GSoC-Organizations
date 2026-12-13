@@ -237,7 +237,7 @@ test('taxonomy indexes link to canonical static pages and keep other labels filt
   );
   await expect(
     page
-      .locator('.hero-taxonomy')
+      .getByRole('group', { name: 'Technologies' })
       .getByRole('link', { name: 'Python', exact: true }),
   ).toHaveAttribute('href', '/technology/python/');
 

@@ -547,7 +547,8 @@ html.organization-view-loading .site-loading {
   gap: 8px;
 }
 
-.filter-section-icon {
+.filter-section-icon,
+.taxonomy-icon {
   width: 20px;
   height: 20px;
   flex: 0 0 auto;
@@ -684,6 +685,19 @@ html.organization-view-loading .site-loading {
 
 .check-row small {
   color: var(--text-secondary);
+}
+
+.taxonomy-option {
+  align-items: center;
+}
+
+.taxonomy-option input {
+  margin: 0;
+}
+
+.taxonomy-option > span {
+  align-self: center;
+  justify-self: start;
 }
 
 .filter-no-results {
@@ -1113,8 +1127,11 @@ html.organization-view-loading .site-loading {
 }
 
 .category-label {
+  display: inline-flex;
   align-self: flex-start;
+  align-items: center;
   max-width: 100%;
+  min-height: 22px;
   padding: 2px 7px;
   overflow: hidden;
   border-radius: 6px;
@@ -1211,6 +1228,7 @@ a.category-label:hover {
 .tag {
   display: inline-flex;
   align-items: center;
+  max-width: 100%;
   min-height: 22px;
   padding: 2px 7px;
   border: 1px solid var(--blue);
@@ -1220,6 +1238,7 @@ a.category-label:hover {
   font-size: 10px;
   font-weight: 650;
   text-decoration: none;
+  overflow-wrap: anywhere;
 }
 
 .tag.muted {
@@ -1419,34 +1438,54 @@ a.category-label:hover {
   color: var(--text-secondary);
 }
 
-.hero-taxonomy {
+.organization-taxonomy {
   display: grid;
-  gap: 6px;
+  gap: 8px;
 }
 
 .taxonomy-group {
-  display: flex;
-  align-items: flex-start;
-  gap: 9px;
+  display: grid;
+  min-width: 0;
+  align-items: start;
+  gap: 4px;
+  scroll-margin-top: 20px;
 }
 
 .taxonomy-label {
-  min-width: 72px;
-  padding-top: 3px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
   color: var(--text-secondary);
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 750;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
 }
 
-.hero-taxonomy .tag-row {
-  gap: 4px;
+.taxonomy-icon {
+  width: 16px;
+  height: 16px;
 }
 
-.hero-taxonomy .tag {
-  padding: 3px 8px;
-  font-size: 10px;
+.filter-heading .taxonomy-label {
+  gap: 8px;
+  color: var(--text);
+  font-size: 13px;
+}
+
+.filter-heading .taxonomy-icon {
+  width: 20px;
+  height: 20px;
+}
+
+.organization-heading .taxonomy-group {
+  grid-template-columns: 98px minmax(0, 1fr);
+  align-items: baseline;
+  gap: 9px;
+}
+
+.taxonomy-more {
+  padding: 2px 4px;
+  font-size: 11px;
+  font-weight: 700;
 }
 
 .hero-summary {
@@ -2490,13 +2529,9 @@ body.directory-page .site-footer {
     grid-template-columns: 1fr;
   }
 
-  .taxonomy-group {
-    flex-direction: column;
+  .organization-heading .taxonomy-group {
+    grid-template-columns: 1fr;
     gap: 4px;
-  }
-
-  .taxonomy-label {
-    min-width: 0;
   }
 
   .section-heading {

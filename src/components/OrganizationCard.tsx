@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import type { OrganizationSummary } from '../types';
+import OrganizationTaxonomy from './OrganizationTaxonomy';
 
 const prefetchedProfiles = new Set<string>();
 
@@ -99,16 +100,6 @@ export default function OrganizationCard({
         </button>
       </div>
       <div className="org-card-body">
-        <div className="tag-row">
-          {(organization.categories?.length
-            ? organization.categories
-            : [organization.category]
-          ).map((category) => (
-            <span className="category-label" key={category}>
-              {category}
-            </span>
-          ))}
-        </div>
         <h2>
           <a href={profileUrl} target="_blank" rel="noreferrer">
             {organization.name}
@@ -123,13 +114,10 @@ export default function OrganizationCard({
             <span key={year}>{year}</span>
           ))}
         </div>
-        <div className="tag-row" aria-label="Technologies">
-          {organization.technologies.map((technology) => (
-            <span className="tag" key={technology}>
-              {technology}
-            </span>
-          ))}
-        </div>
+        <OrganizationTaxonomy
+          organization={organization}
+          moreTopicsHref={`${profileUrl}#${organization.slug}-topic`}
+        />
       </div>
       <dl className="card-metrics">
         <div>

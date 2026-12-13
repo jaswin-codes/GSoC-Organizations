@@ -189,7 +189,7 @@ test('searches the complete directory, ranks names, and clears cleanly', async (
   await expect(page.locator('.org-card')).toHaveCount(48);
 });
 
-test('uses fresh cached logos and shows all years and technology labels', async ({
+test('uses cached logos, shows years, and labels the three card filter groups', async ({
   page,
 }) => {
   await page.goto('/?q=NumFOCUS');
@@ -203,13 +203,29 @@ test('uses fresh cached logos and shows all years and technology labels', async 
   await expect(card.locator('.year-row span')).toHaveText(
     numfocus.years.map(String),
   );
-  await expect(card.locator('[aria-label="Technologies"] .tag')).toHaveText(
-    numfocus.technologies,
-  );
+  await expect(
+    card.getByRole('group', { name: 'Categories' }).locator('.category-label'),
+  ).toHaveText(numfocus.categories);
+  await expect(
+    card.getByRole('group', { name: 'Technologies' }).locator('.tag'),
+  ).toHaveText(numfocus.technologies);
+  const topics = card.getByRole('group', { name: 'Topics' });
+  await expect(topics.locator('.tag')).toHaveText(numfocus.topics.slice(0, 3));
   expect(await card.locator('.card-metrics dd').allTextContents()).toEqual([
     String(numfocus.totalProjects),
     String(numfocus.participationCount),
   ]);
+  const [profile] = await Promise.all([
+    page.waitForEvent('popup'),
+    topics.getByRole('link', { name: 'See all topics for NumFOCUS' }).click(),
+  ]);
+  try {
+    await expect(
+      profile.getByRole('group', { name: 'Topics' }).getByRole('link'),
+    ).toHaveText(numfocus.topics);
+  } finally {
+    await profile.close();
+  }
 });
 
 test('opens profile in a new tab by clicking the card body', async ({

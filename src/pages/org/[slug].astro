@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import GitHubStarButton from '../../components/GitHubStarButton';
+import OrganizationTaxonomy from '../../components/OrganizationTaxonomy';
 import ParticipationChart from '../../components/ParticipationChart.astro';
 import ProgramAnnouncement from '../../components/ProgramAnnouncement';
 import organizationsData from '../../data/organizations.json';
@@ -159,46 +160,12 @@ const organizationStructuredData = [
         <span>{initials}</span>
       </div>
       <div class="organization-heading">
-        <div class="tag-row">
-          {
-            (organization.categories?.length
-              ? organization.categories
-              : [organization.category]
-            ).map((category) => (
-              <a class="category-label" href={facetUrl('category', category)}>
-                {category}
-              </a>
-            ))
-          }
-        </div>
         <h1>{organization.name}</h1>
         <p>{organization.description}</p>
-        <div class="hero-taxonomy">
-          <div class="taxonomy-group">
-            <span class="taxonomy-label">Technologies</span>
-            <div class="tag-row">
-              {
-                organization.technologies.map((technology) => (
-                  <a class="tag" href={facetUrl('technology', technology)}>
-                    {technology}
-                  </a>
-                ))
-              }
-            </div>
-          </div>
-          <div class="taxonomy-group">
-            <span class="taxonomy-label">Topics</span>
-            <div class="tag-row">
-              {
-                organization.topics.map((topic) => (
-                  <a class="tag muted" href={facetUrl('topic', topic)}>
-                    {topic}
-                  </a>
-                ))
-              }
-            </div>
-          </div>
-        </div>
+        <OrganizationTaxonomy
+          organization={organization}
+          facetHref={facetUrl}
+        />
       </div>
       <div class="hero-summary">
         <dl class="hero-metrics">

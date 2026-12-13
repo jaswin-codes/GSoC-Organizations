@@ -4,7 +4,9 @@ import {
   type FilterOption as Option,
   type FilterOptionSort as OptionSort,
 } from '../lib/filter-options';
+import type { TaxonomyHubKind } from '../lib/hubs';
 import type { FilterState } from '../types';
+import { TaxonomyLabel, taxonomyPresentation } from './OrganizationTaxonomy';
 
 type Props = {
   state: FilterState;
@@ -42,24 +44,6 @@ const filterIcons = {
       <path d="M7 3v4m10-4v4M3 10h18m-13 4h1m6 0h1m-8 3h1m6 0h1" />
     </>
   ),
-  categories: (
-    <>
-      <path d="m12 3 9 4.5-9 4.5-9-4.5L12 3Z" />
-      <path d="m3 12 9 4.5 9-4.5M3 16.5l9 4.5 9-4.5" />
-    </>
-  ),
-  technologies: (
-    <>
-      <rect x="3" y="4" width="18" height="16" rx="2" />
-      <path d="M3 8h18m-11 3-3 3 3 3m4-6 3 3-3 3" />
-    </>
-  ),
-  topics: (
-    <>
-      <path d="M3 5a2 2 0 0 1 2-2h6a2 2 0 0 1 1.4.6l8 8a2 2 0 0 1 0 2.8l-6 6a2 2 0 0 1-2.8 0l-8-8A2 2 0 0 1 3 11Z" />
-      <circle cx="7.5" cy="7.5" r="1" />
-    </>
-  ),
 };
 
 function FilterIcon({ name }: { name: keyof typeof filterIcons }) {
@@ -76,16 +60,14 @@ function FilterIcon({ name }: { name: keyof typeof filterIcons }) {
 }
 
 function FilterGroup({
-  title,
-  icon,
+  kind,
   values,
   options,
   onToggle,
   onReset,
   sortBy = 'frequency',
 }: {
-  title: string;
-  icon: keyof typeof filterIcons;
+  kind: TaxonomyHubKind;
   values: string[];
   options: Option[];
   onToggle: (value: string) => void;
@@ -94,7 +76,8 @@ function FilterGroup({
 }) {
   const [query, setQuery] = useState('');
   const [expanded, setExpanded] = useState(false);
-  const headingId = `filter-${title.replaceAll(' ', '-').toLowerCase()}`;
+  const { title, badgeClass } = taxonomyPresentation[kind];
+  const headingId = `filter-${kind}`;
 
   const matchingOptions = useMemo(
     () => filterAndSortOptions(options, query, sortBy),
@@ -111,8 +94,7 @@ function FilterGroup({
     <section className="filter-group" aria-labelledby={headingId}>
       <div className="filter-heading">
         <h3 id={headingId}>
-          <FilterIcon name={icon} />
-          {title}
+          <TaxonomyLabel kind={kind} />
           {values.length > 0 && (
             <span className="filter-selected-count">{values.length}</span>
           )}
@@ -141,14 +123,16 @@ function FilterGroup({
 
       <div className="filter-options">
         {visibleOptions.map((option) => (
-          <label className="check-row" key={option.value}>
+          <label className="check-row taxonomy-option" key={option.value}>
             <input
               type="checkbox"
               aria-label={option.value}
               checked={values.includes(option.value)}
               onChange={() => onToggle(option.value)}
             />
-            <span title={option.value}>{option.value}</span>
+            <span className={badgeClass} title={option.value}>
+              {option.value}
+            </span>
             <small>{option.count.toLocaleString()}</small>
           </label>
         ))}
@@ -296,8 +280,7 @@ export default function FilterSidebar({
       </section>
 
       <FilterGroup
-        title="Categories"
-        icon="categories"
+        kind="category"
         values={state.categories}
         options={options.categories}
         sortBy="name"
@@ -307,8 +290,7 @@ export default function FilterSidebar({
         onReset={() => onChange({ ...state, categories: [] })}
       />
       <FilterGroup
-        title="Technologies"
-        icon="technologies"
+        kind="technology"
         values={state.technologies}
         options={options.technologies}
         onToggle={(value) =>
@@ -320,8 +302,7 @@ export default function FilterSidebar({
         onReset={() => onChange({ ...state, technologies: [] })}
       />
       <FilterGroup
-        title="Topics"
-        icon="topics"
+        kind="topic"
         values={state.topics}
         options={options.topics}
         onToggle={(value) =>
