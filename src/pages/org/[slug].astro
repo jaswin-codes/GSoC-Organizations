@@ -1,9 +1,10 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import ContributionAnnouncement from '../../components/ContributionAnnouncement';
 import GitHubStarButton from '../../components/GitHubStarButton';
 import ParticipationChart from '../../components/ParticipationChart.astro';
+import ProgramAnnouncement from '../../components/ProgramAnnouncement';
 import organizationsData from '../../data/organizations.json';
+import { directoryOptions } from '../../lib/directory-data.server';
 import {
   hubSlug,
   taxonomyFilterUrl,
@@ -128,7 +129,7 @@ const organizationStructuredData = [
       </form>
       <GitHubStarButton />
     </header>
-    <ContributionAnnouncement embedded />
+    <ProgramAnnouncement latestYear={directoryOptions.latestYear} embedded />
     <nav class="breadcrumbs" aria-label="Breadcrumb">
       <a href="/">Organizations</a><span>/</span><span aria-current="page"
         >{organization.name}</span

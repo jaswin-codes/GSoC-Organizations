@@ -273,7 +273,7 @@ html.organization-view-loading .site-loading {
   margin-bottom: 0;
 }
 
-.contribution-announcement {
+.program-announcement {
   display: flex;
   width: calc(100% - 56px);
   max-width: calc(var(--content) - 56px);
@@ -288,19 +288,19 @@ html.organization-view-loading .site-loading {
   color: var(--text);
 }
 
-.contribution-announcement.is-embedded {
+.program-announcement.is-embedded {
   width: 100%;
   max-width: none;
   margin: -6px 0 18px;
 }
 
-.contribution-announcement.is-compact {
+.program-announcement.is-compact {
   width: 100%;
   max-width: none;
   margin: -8px 0 16px;
 }
 
-.contribution-announcement p {
+.program-announcement p {
   min-width: 0;
   flex: 1;
   margin: 0;
@@ -309,11 +309,11 @@ html.organization-view-loading .site-loading {
   line-height: 1.35;
 }
 
-.contribution-announcement strong {
+.program-announcement strong {
   color: var(--text);
 }
 
-.contribution-announcement > a {
+.program-announcement > a {
   display: inline-flex;
   min-height: 26px;
   flex: 0 0 auto;
@@ -328,7 +328,7 @@ html.organization-view-loading .site-loading {
   text-decoration: none;
 }
 
-.contribution-announcement > a:hover {
+.program-announcement > a:hover {
   background: var(--orange);
   color: #fff;
 }
@@ -493,22 +493,6 @@ html.organization-view-loading .site-loading {
   max-width: var(--content);
   margin: 0 auto;
   padding: 22px 28px 28px;
-}
-
-.directory-discovery {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px 22px;
-  max-width: var(--content);
-  margin: 0 auto;
-  padding: 0 28px;
-  font-size: 13px;
-  font-weight: 650;
-}
-
-.directory-discovery a {
-  color: var(--blue-dark);
-  text-underline-offset: 3px;
 }
 
 .directory-loading {
@@ -2382,27 +2366,27 @@ body.directory-page .site-footer {
 }
 
 @media (max-width: 760px) {
-  .contribution-announcement {
+  .program-announcement {
     width: calc(100% - 28px);
     align-items: flex-start;
     flex-wrap: wrap;
   }
 
-  .contribution-announcement.is-embedded {
+  .program-announcement.is-embedded {
     width: 100%;
   }
 
-  .contribution-announcement.is-compact {
+  .program-announcement.is-compact {
     width: 100%;
     max-width: none;
     margin: -6px 0 14px;
   }
 
-  .contribution-announcement p {
+  .program-announcement p {
     flex: 1 1 100%;
   }
 
-  .contribution-announcement > a {
+  .program-announcement > a {
     margin-left: 0;
   }
 

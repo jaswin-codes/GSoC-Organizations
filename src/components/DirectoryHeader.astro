@@ -1,6 +1,7 @@
 ---
-import ContributionAnnouncement from './ContributionAnnouncement';
+import { directoryOptions } from '../lib/directory-data.server';
 import GitHubStarButton from './GitHubStarButton';
+import ProgramAnnouncement from './ProgramAnnouncement';
 ---
 
 <header class="directory-header hub-directory-header">
@@ -40,4 +41,4 @@ import GitHubStarButton from './GitHubStarButton';
   </form>
   <GitHubStarButton />
 </header>
-<ContributionAnnouncement embedded />
+<ProgramAnnouncement latestYear={directoryOptions.latestYear} embedded />

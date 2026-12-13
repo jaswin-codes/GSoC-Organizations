@@ -11,8 +11,13 @@ const organizations: OrganizationSummary[] = JSON.parse(
 const routes = JSON.parse(
   readFileSync('src/data/published-routes.json', 'utf8'),
 );
+const latestYear = Math.max(
+  ...organizations.map(({ latestYear }) => latestYear),
+);
+const legacyYears = Array.from({ length: 8 }, (_, index) => latestYear - index);
+const legacyUrl = `/?${legacyYears.map((year) => `year=${year}`).join('&')}`;
 
-test('exposes the current year before filters without JavaScript and sends only 48 records', async ({
+test('exposes the legacy filter link without JavaScript and sends only 48 records', async ({
   browser,
   baseURL,
 }) => {
@@ -22,14 +27,13 @@ test('exposes the current year before filters without JavaScript and sends only 
   });
   try {
     const page = await context.newPage();
-    const response = await page.goto('/');
-    const html = await response!.text();
+    await page.goto('/');
     await expect(
-      page.getByRole('link', { name: 'GSoC 2026 organizations', exact: true }),
-    ).toHaveAttribute('href', '/year/2026/');
-    expect(html.indexOf('class="directory-discovery"')).toBeLessThan(
-      html.indexOf('class="desktop-filters"'),
-    );
+      page.getByRole('link', { name: 'Browse legacy organizations' }),
+    ).toHaveAttribute('href', legacyUrl);
+    await expect(
+      page.getByRole('navigation', { name: 'Browse GSoC archives' }),
+    ).toHaveCount(0);
     await expect(page.locator('.org-card')).toHaveCount(48);
     // The initial document must not carry the complete directory in island props.
     const props = JSON.parse(
@@ -40,12 +44,42 @@ test('exposes the current year before filters without JavaScript and sends only 
     );
     expect(props.initialOrganizations[1]).toHaveLength(48);
     expect(props).not.toHaveProperty('organizations');
-    await page
-      .getByRole('link', { name: 'GSoC 2026 organizations', exact: true })
-      .click();
-    await expect(page.getByRole('heading', { level: 1 })).toContainText('2026');
   } finally {
     await context.close();
+  }
+});
+
+test('shows legacy organizations that participated in all eight consecutive years', async ({
+  page,
+  isMobile,
+}) => {
+  const legacyOrganizations = sortOrganizations(
+    organizations.filter((organization) =>
+      legacyYears.every((year) => organization.years.includes(year)),
+    ),
+    'recent',
+  );
+  await page.goto('/org/videolan-vlmc-project/');
+  await page.getByRole('link', { name: 'Browse legacy organizations' }).click();
+  await expect(page).toHaveURL(new URL(legacyUrl, page.url()).href);
+  await expect(page.getByTestId('explorer')).toHaveAttribute(
+    'data-ready',
+    'true',
+  );
+  await expect(page.locator('.results-toolbar')).toContainText(
+    `${legacyOrganizations.length.toLocaleString()} organization name records`,
+  );
+  await expect(page.locator('.org-card h2 a')).toHaveText(
+    legacyOrganizations.slice(0, 48).map(({ name }) => name),
+  );
+  if (isMobile) await page.getByRole('button', { name: 'Filters (8)' }).click();
+  const filters = page.locator(
+    isMobile ? '.filter-drawer' : '.desktop-filters',
+  );
+  for (const year of legacyYears) {
+    await expect(
+      filters.getByRole('checkbox', { name: `Participation year ${year}` }),
+    ).toBeChecked();
   }
 });
 

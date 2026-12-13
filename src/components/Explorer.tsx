@@ -16,10 +16,10 @@ import {
   directoryPageUrl,
   ORGANIZATIONS_PER_BATCH,
 } from '../lib/directory-pagination';
-import ContributionAnnouncement from './ContributionAnnouncement';
 import FilterSidebar from './FilterSidebar';
 import GitHubStarButton from './GitHubStarButton';
 import OrganizationCard from './OrganizationCard';
+import ProgramAnnouncement from './ProgramAnnouncement';
 import SortControl from './SortControl';
 
 const BOOKMARKS_KEY = 'gsoc-explorer-bookmarks-v1';
@@ -249,10 +249,6 @@ export default function Explorer({
           <GitHubStarButton />
         </header>
       </div>
-      <nav className="directory-discovery" aria-label="Browse GSoC archives">
-        <a href="/year/2026/">GSoC 2026 organizations</a>
-        <a href="/years/">All program years</a>
-      </nav>
       <div className="explorer-layout">
         <aside className="desktop-filters" aria-label="Organization filters">
           <FilterSidebar
@@ -341,7 +337,7 @@ export default function Explorer({
             </div>
           </div>
 
-          <ContributionAnnouncement compact />
+          <ProgramAnnouncement latestYear={options.latestYear} compact />
 
           {loadError && needsFullDirectory ? (
             <div className="empty-state" role="alert">
