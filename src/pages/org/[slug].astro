@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { ComparisonToggle } from '../../components/ComparisonControls';
 import GitHubStarButton from '../../components/GitHubStarButton';
 import OrganizationTaxonomy from '../../components/OrganizationTaxonomy';
 import ParticipationChart from '../../components/ParticipationChart.astro';
@@ -213,6 +214,10 @@ const organizationStructuredData = [
               </a>
             ) : null
           }
+          <ComparisonToggle
+            organization={{ slug: organization.slug, name: organization.name }}
+            client:load
+          />
         </div>
       </div>
     </section>

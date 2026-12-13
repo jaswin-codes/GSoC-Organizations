@@ -83,6 +83,11 @@ export type DirectoryFilterOptions = {
   topics: { value: string; count: number }[];
 };
 
+export type ComparisonOrganization = OrganizationSummary &
+  Pick<Organization, 'website'> & {
+    projectCounts: Pick<Participation, 'year' | 'projectCount'>[];
+  };
+
 export type SortKey = 'recent' | 'projects' | 'years' | 'name';
 
 export type FilterState = {

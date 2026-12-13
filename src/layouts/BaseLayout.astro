@@ -1,5 +1,8 @@
 ---
 import '../styles/global.css';
+import '../styles/comparison.css';
+import ComparisonControls from '../components/ComparisonControls';
+import { COMPARISON_PATH } from '../lib/comparison';
 import { DIRECTORY_AVAILABLE } from '../lib/site-status.js';
 
 interface Props {
@@ -181,6 +184,11 @@ const jsonLd = {
     <div id="main-content">
       <slot />
     </div>
+    {
+      DIRECTORY_AVAILABLE && canonicalUrl.pathname !== COMPARISON_PATH && (
+        <ComparisonControls client:load />
+      )
+    }
     <footer class="site-footer">
       <div class="footer-inner">
         <div class="footer-brand">

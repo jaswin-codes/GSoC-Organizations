@@ -16,6 +16,7 @@ import {
   directoryPageUrl,
   ORGANIZATIONS_PER_BATCH,
 } from '../lib/directory-pagination';
+import { ComparisonLink } from './ComparisonControls';
 import FilterSidebar from './FilterSidebar';
 import GitHubStarButton from './GitHubStarButton';
 import OrganizationCard from './OrganizationCard';
@@ -293,6 +294,7 @@ export default function Explorer({
                 : 'organization name records'}
             </div>
             <div className="toolbar-actions">
+              <ComparisonLink />
               <a
                 className="button secondary-button saved-organizations-link"
                 href={shortlistOnly ? '/' : '/shortlist/'}
