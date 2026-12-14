@@ -1,9 +1,63 @@
-import type { ReactNode } from 'react';
+import { useEffect, useId, useRef, useState, type ReactNode } from 'react';
 import type { ComparisonOrganization } from '../types';
+import OrganizationLinkButton, {
+  type OrganizationLinkKind,
+} from './OrganizationLinkButton';
 import { taxonomyPresentation } from './OrganizationTaxonomy';
+import SaveOrganizationButton from './SaveOrganizationButton';
 
-function missingData(label = 'Not recorded') {
-  return <span className="comparison-missing">{label}</span>;
+function ComparisonOrganizationHeader({
+  slug,
+  name,
+  logo,
+  saved,
+  onToggleBookmark,
+}: Pick<ComparisonOrganization, 'slug' | 'name' | 'logo'> & {
+  saved: boolean;
+  onToggleBookmark: () => void;
+}) {
+  const nameId = useId();
+  const [logoFailed, setLogoFailed] = useState(false);
+
+  return (
+    <th scope="col" aria-labelledby={nameId}>
+      <div className="comparison-profile-heading">
+        <a className="comparison-profile-link" href={`/org/${slug}/`}>
+          <span className="comparison-profile-logo" aria-hidden="true">
+            {logo && !logoFailed ? (
+              <img
+                src={logo}
+                alt=""
+                width="76"
+                height="48"
+                loading="lazy"
+                decoding="async"
+                onError={() => setLogoFailed(true)}
+              />
+            ) : (
+              name
+                .split(/\s+/)
+                .slice(0, 2)
+                .map((word) => word[0])
+                .join('')
+            )}
+          </span>
+          <span id={nameId} className="comparison-profile-name">
+            {name}
+          </span>
+        </a>
+        <SaveOrganizationButton
+          saved={saved}
+          onToggle={onToggleBookmark}
+          organizationName={name}
+        />
+      </div>
+    </th>
+  );
+}
+
+function missingData() {
+  return <span className="comparison-missing">Not recorded</span>;
 }
 
 function taxonomyBadges(
@@ -23,12 +77,13 @@ function taxonomyBadges(
   );
 }
 
-function externalLink(url: string | undefined, label: string, name: string) {
+function externalLink(
+  url: string | undefined,
+  kind: OrganizationLinkKind,
+  name: string,
+) {
   return url ? (
-    <a href={url} target="_blank" rel="noreferrer">
-      {label}
-      <span className="sr-only"> for {name} (opens in a new tab)</span>
-    </a>
+    <OrganizationLinkButton href={url} kind={kind} organizationName={name} />
   ) : (
     missingData()
   );
@@ -69,15 +124,14 @@ const rows: {
   },
   {
     label: 'Official website',
-    value: ({ website, name }) =>
-      externalLink(website, 'Official website', name),
+    value: ({ website, name }) => externalLink(website, 'website', name),
   },
   {
     label: 'Repository',
     value: ({ repository, name }) =>
       externalLink(
         repository.repositories[0]?.url ?? repository.organizationProfile,
-        'Repository',
+        'repository',
         name,
       ),
   },
@@ -85,60 +139,82 @@ const rows: {
 
 export default function ComparisonTable({
   organizations,
+  bookmarks,
+  onToggleBookmark,
 }: {
   organizations: readonly ComparisonOrganization[];
+  bookmarks: readonly string[];
+  onToggleBookmark: (slug: string) => void;
 }) {
-  const years = [
-    ...new Set(
-      organizations.flatMap(({ projectCounts }) =>
-        projectCounts.map(({ year }) => year),
-      ),
-    ),
-  ].sort((a, b) => b - a);
+  const scrollRegion = useRef<HTMLDivElement>(null);
+  const table = useRef<HTMLTableElement>(null);
+  const [isScrollable, setIsScrollable] = useState(false);
+
+  useEffect(() => {
+    const region = scrollRegion.current;
+    const comparisonTable = table.current;
+    if (!region || !comparisonTable) return;
+
+    const observer = new ResizeObserver(() =>
+      setIsScrollable(region.scrollWidth > region.clientWidth),
+    );
+    observer.observe(region);
+    observer.observe(comparisonTable);
+    return () => observer.disconnect();
+  }, []);
 
   return (
-    <div
-      className="comparison-table-scroll"
-      role="region"
-      aria-label="Side-by-side organization comparison"
-      tabIndex={0}
-    >
-      <table className="comparison-table" data-columns={organizations.length}>
-        <caption className="sr-only">
-          Selected organization profiles and project counts
-        </caption>
-        <thead>
-          <tr>
-            <th scope="col">Organization</th>
-            {organizations.map(({ slug, name }) => (
-              <th scope="col" key={slug}>
-                <a href={`/org/${slug}/`}>{name}</a>
-              </th>
+    <>
+      {isScrollable && (
+        <p className="comparison-scroll-hint" id="comparison-scroll-hint">
+          Scroll horizontally to see all columns.
+        </p>
+      )}
+      <div
+        className="comparison-table-scroll"
+        role="region"
+        aria-label="Side-by-side organization comparison"
+        aria-describedby={isScrollable ? 'comparison-scroll-hint' : undefined}
+        ref={scrollRegion}
+        tabIndex={0}
+      >
+        <table
+          className="comparison-table"
+          ref={table}
+          style={{
+            minWidth: `calc(var(--comparison-label-width) + ${organizations.length * 14}rem)`,
+          }}
+        >
+          <caption className="sr-only">
+            Selected organization profiles and project counts
+          </caption>
+          <thead>
+            <tr>
+              <th scope="col">Organization</th>
+              {organizations.map(({ slug, name, logo }) => (
+                <ComparisonOrganizationHeader
+                  key={slug}
+                  slug={slug}
+                  name={name}
+                  logo={logo}
+                  saved={bookmarks.includes(slug)}
+                  onToggleBookmark={() => onToggleBookmark(slug)}
+                />
+              ))}
+            </tr>
+          </thead>
+          <tbody>
+            {rows.map(({ label, value }) => (
+              <tr key={label}>
+                <th scope="row">{label}</th>
+                {organizations.map((organization) => (
+                  <td key={organization.slug}>{value(organization)}</td>
+                ))}
+              </tr>
             ))}
-          </tr>
-        </thead>
-        <tbody>
-          {rows.map(({ label, value }) => (
-            <tr key={label}>
-              <th scope="row">{label}</th>
-              {organizations.map((organization) => (
-                <td key={organization.slug}>{value(organization)}</td>
-              ))}
-            </tr>
-          ))}
-          {years.map((year) => (
-            <tr key={year}>
-              <th scope="row">Projects in {year}</th>
-              {organizations.map(({ slug, projectCounts }) => (
-                <td key={slug}>
-                  {projectCounts.find((entry) => entry.year === year)
-                    ?.projectCount ?? missingData()}
-                </td>
-              ))}
-            </tr>
-          ))}
-        </tbody>
-      </table>
-    </div>
+          </tbody>
+        </table>
+      </div>
+    </>
   );
 }

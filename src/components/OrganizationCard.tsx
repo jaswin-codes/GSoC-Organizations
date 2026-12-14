@@ -118,7 +118,7 @@ export default function OrganizationCard({
         </div>
         <OrganizationTaxonomy
           organization={organization}
-          moreTopicsHref={`${profileUrl}#${organization.slug}-topic`}
+          cardProfileHref={profileUrl}
         />
       </div>
       <dl className="card-metrics">

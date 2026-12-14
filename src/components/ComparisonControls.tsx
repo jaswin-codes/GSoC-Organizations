@@ -1,5 +1,7 @@
+import type { ReactNode } from 'react';
 import {
   COMPARISON_LIMIT,
+  COMPARISON_LIMIT_MESSAGE,
   comparisonPath,
   type ComparisonSelection,
 } from '../lib/comparison';
@@ -8,21 +10,9 @@ import {
   toggleSavedComparison,
   useComparison,
 } from '../lib/comparison-store';
+import OrganizationViewIcon from './OrganizationViewIcon';
 
-function ComparisonIcon({ selected = false }: { selected?: boolean }) {
-  return (
-    <svg className="comparison-icon" viewBox="0 0 24 24" aria-hidden="true">
-      {selected ? (
-        <path d="m5 12 4 4L19 6" />
-      ) : (
-        <>
-          <rect x="3" y="5" width="18" height="14" rx="2" />
-          <path d="M12 5v14" />
-        </>
-      )}
-    </svg>
-  );
-}
+const visibleSelectionCount = 3;
 
 export function ComparisonToggle({
   organization,
@@ -33,7 +23,7 @@ export function ComparisonToggle({
 }) {
   const { selected } = useComparison();
   const isSelected = selected.some(({ slug }) => slug === organization.slug);
-  const isFull = !isSelected && selected.length >= COMPARISON_LIMIT;
+  const atLimit = !isSelected && selected.length >= COMPARISON_LIMIT;
 
   return (
     <button
@@ -41,14 +31,16 @@ export function ComparisonToggle({
       className={
         compact
           ? 'comparison-toggle comparison-card-toggle'
-          : 'button secondary-button comparison-toggle comparison-profile-toggle'
+          : 'icon-button comparison-toggle'
       }
-      aria-label={compact ? `Compare ${organization.name}` : undefined}
+      aria-label={
+        compact ? `Compare ${organization.name}` : 'Compare organization'
+      }
       aria-pressed={isSelected}
-      aria-disabled={isFull || undefined}
+      aria-disabled={atLimit || undefined}
       title={
-        isFull
-          ? 'Remove an organization to add another'
+        atLimit
+          ? COMPARISON_LIMIT_MESSAGE
           : isSelected
             ? 'Remove from comparison'
             : 'Add to comparison'
@@ -57,22 +49,25 @@ export function ComparisonToggle({
       data-comparison-entry={!compact || undefined}
       onClick={() => toggleSavedComparison(organization)}
     >
-      <ComparisonIcon selected={isSelected} />
-      {!compact && 'Compare organization'}
+      <OrganizationViewIcon name="compare" className="comparison-icon" />
     </button>
   );
 }
 
 export function ComparisonLink() {
   const { selected } = useComparison();
+
   return (
     <a
       className="button secondary-button comparison-entry"
       href={comparisonPath(selected.map(({ slug }) => slug))}
       data-comparison-entry
     >
-      <ComparisonIcon />
+      <OrganizationViewIcon name="compare" className="comparison-icon" />
       Compare organizations
+      {selected.length > 0 && (
+        <span className="organization-count-badge">{selected.length}</span>
+      )}
     </a>
   );
 }
@@ -82,48 +77,63 @@ export function ComparisonSelectionTray({
   onRemove,
   onClear,
   compareHref,
+  browseLink,
 }: {
   selected: readonly ComparisonSelection[];
   onRemove: (organization: ComparisonSelection) => void;
   onClear: () => void;
   compareHref?: string;
+  browseLink?: ReactNode;
 }) {
   if (!selected.length) return null;
+
+  const visible = selected.slice(0, visibleSelectionCount);
+  const remaining = selected.slice(visibleSelectionCount);
+  const atLimit = selected.length >= COMPARISON_LIMIT;
+
+  const renderSelection = (organization: ComparisonSelection) => (
+    <li key={organization.slug}>
+      <span>{organization.name}</span>
+      <button
+        className="comparison-remove"
+        type="button"
+        aria-label={`Remove ${organization.name} from comparison`}
+        onClick={() => onRemove(organization)}
+      >
+        <svg className="comparison-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="m6 6 12 12M18 6 6 18" />
+        </svg>
+      </button>
+    </li>
+  );
 
   return (
     <section className="comparison-tray" aria-label="Comparison selection">
       <div className="comparison-tray-content">
         <p className="comparison-tray-heading">
           <strong>
-            {selected.length} of {COMPARISON_LIMIT} selected
+            {selected.length}{' '}
+            {selected.length === 1 ? 'organization' : 'organizations'} selected
           </strong>
-          <span>
-            {selected.length === COMPARISON_LIMIT
-              ? 'Remove one to add another.'
-              : 'Select 2 or 3 organizations.'}
-          </span>
+          {atLimit && <span>Limit reached. Remove one to add another.</span>}
+          {selected.length === 1 && <span>Add one more to compare.</span>}
         </p>
         <ul className="comparison-selection-list">
-          {selected.map((organization) => (
-            <li key={organization.slug}>
-              <span>{organization.name}</span>
-              <button
-                className="comparison-remove"
-                type="button"
-                aria-label={`Remove ${organization.name} from comparison`}
-                onClick={() => onRemove(organization)}
-              >
-                <svg
-                  className="comparison-icon"
-                  viewBox="0 0 24 24"
-                  aria-hidden="true"
-                >
-                  <path d="m6 6 12 12M18 6 6 18" />
-                </svg>
-              </button>
-            </li>
-          ))}
+          {visible.map(renderSelection)}
         </ul>
+        {remaining.length > 0 && (
+          <details className="comparison-more">
+            <summary className="button secondary-button comparison-more-button">
+              <span className="comparison-more-count">
+                +{remaining.length} more
+              </span>
+              <span className="comparison-show-fewer">Show fewer</span>
+            </summary>
+            <ul className="comparison-selection-list comparison-overflow-list">
+              {remaining.map(renderSelection)}
+            </ul>
+          </details>
+        )}
       </div>
       <div className="comparison-tray-actions">
         <button
@@ -133,6 +143,7 @@ export function ComparisonSelectionTray({
         >
           Clear all
         </button>
+        {browseLink}
         {compareHref &&
           (selected.length < 2 ? (
             <button className="button primary-button" type="button" disabled>

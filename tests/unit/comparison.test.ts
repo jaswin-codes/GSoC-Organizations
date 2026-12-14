@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import {
+  COMPARISON_LIMIT,
   comparisonPath,
-  comparisonShareUrl,
   parseComparisonSlugs,
   toggleComparison,
 } from '../../src/lib/comparison';
@@ -14,7 +14,7 @@ const known = new Set([
 ]);
 
 describe('comparison links', () => {
-  it('restores up to three known slugs in their original order', () => {
+  it('restores all known slugs in their original order', () => {
     expect(
       parseComparisonSlugs(
         '?orgs=unknown,numfocus,numfocus,python-software-foundation%2Capache-software-foundation,cern-hsf&utm_source=test',
@@ -24,6 +24,7 @@ describe('comparison links', () => {
       'numfocus',
       'python-software-foundation',
       'apache-software-foundation',
+      'cern-hsf',
     ]);
   });
 
@@ -49,28 +50,40 @@ describe('comparison links', () => {
 
   it('makes a stable, clean share URL and falls back to the bare comparison path', () => {
     expect(
-      comparisonShareUrl('https://gsocorganizations.xyz/?utm_source=test', [
+      comparisonPath([
         'numfocus',
         'python-software-foundation',
         'numfocus',
         'bad&ref=1',
       ]),
-    ).toBe(
-      'https://gsocorganizations.xyz/compare/?orgs=numfocus,python-software-foundation',
-    );
+    ).toBe('/compare/?orgs=numfocus,python-software-foundation');
     expect(comparisonPath([])).toBe('/compare/');
   });
 });
 
-it('adds and removes by slug and prevents selecting a fourth organization', () => {
+it('adds a fourth organization and removes selections by slug', () => {
   const [one, two, three, four] = [...known].map((slug) => ({
     slug,
     name: slug,
   }));
   const selected = [one, two, three];
   expect(toggleComparison([one, two], three)).toEqual(selected);
-  expect(toggleComparison(selected, four)).toBe(selected);
+  expect(toggleComparison(selected, four)).toEqual([...selected, four]);
   expect(
     toggleComparison(selected, { ...two, name: 'Different label' }),
   ).toEqual([one, three]);
+});
+
+it('caps restored and new comparisons at the same limit', () => {
+  const entries = Array.from({ length: COMPARISON_LIMIT + 1 }, (_, index) => ({
+    slug: `organization-${index + 1}`,
+    name: `Organization ${index + 1}`,
+  }));
+  const slugs = entries.map(({ slug }) => slug);
+  const atLimit = entries.slice(0, COMPARISON_LIMIT);
+  expect(
+    parseComparisonSlugs(`?orgs=${slugs.join(',')}`, new Set(slugs)),
+  ).toEqual(slugs.slice(0, COMPARISON_LIMIT));
+  expect(toggleComparison(atLimit, entries[COMPARISON_LIMIT])).toBe(atLimit);
+  expect(toggleComparison(atLimit, entries[0])).toEqual(atLimit.slice(1));
 });

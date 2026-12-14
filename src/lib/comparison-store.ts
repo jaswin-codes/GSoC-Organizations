@@ -1,10 +1,11 @@
 import { useSyncExternalStore } from 'react';
 import {
   COMPARISON_LIMIT,
-  isOrganizationSlug,
+  COMPARISON_LIMIT_MESSAGE,
   toggleComparison,
   type ComparisonSelection,
 } from './comparison';
+import { isOrganizationSlug } from './organization-slugs';
 
 const storageKey = 'gsoc-organization-comparison-v1';
 const initialState = {
@@ -91,10 +92,7 @@ export function toggleSavedComparison(organization: ComparisonSelection) {
   const { selected } = state;
   const next = toggleComparison(selected, organization);
   if (next === selected) {
-    publish(
-      selected,
-      'You can compare up to 3 organizations. Remove one to add another.',
-    );
+    publish(selected, COMPARISON_LIMIT_MESSAGE);
     return;
   }
   saveComparison(

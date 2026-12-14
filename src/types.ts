@@ -84,9 +84,7 @@ export type DirectoryFilterOptions = {
 };
 
 export type ComparisonOrganization = OrganizationSummary &
-  Pick<Organization, 'website'> & {
-    projectCounts: Pick<Participation, 'year' | 'projectCount'>[];
-  };
+  Pick<Organization, 'website'>;
 
 export type SortKey = 'recent' | 'projects' | 'years' | 'name';
 

@@ -13,17 +13,10 @@ const organizations = sortOrganizations(
   [...records.values()].map(summarizeOrganization),
   'recent',
 );
-const directoryRecords: ComparisonOrganization[] = organizations.map((org) => {
-  const { website, participations } = records.get(org.slug)!;
-  return {
-    ...org,
-    website,
-    projectCounts: participations.map(({ year, projectCount }) => ({
-      year,
-      projectCount,
-    })),
-  };
-});
+const directoryRecords: ComparisonOrganization[] = organizations.map((org) => ({
+  ...org,
+  website: records.get(org.slug)!.website,
+}));
 export const directoryJson = JSON.stringify(directoryRecords);
 export const directoryDataUrl = publishedRoutes.directoryDataUrl;
 export const directoryDataFile = directoryDataUrl

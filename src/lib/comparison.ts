@@ -1,57 +1,41 @@
-export const COMPARISON_LIMIT = 3;
+import {
+  normalizeOrganizationSlugs,
+  pathWithOrganizationSlugs,
+  readOrganizationSlugs,
+} from './organization-slugs';
+
 export const COMPARISON_PATH = '/compare/';
+export const COMPARISON_LIMIT = 10;
+export const COMPARISON_LIMIT_MESSAGE = `Compare up to ${COMPARISON_LIMIT} organizations. Remove one to add another.`;
 
 export type ComparisonSelection = {
   slug: string;
   name: string;
 };
 
-export function isOrganizationSlug(value: string): boolean {
-  return /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(value);
-}
-
-export function normalizeComparisonSlugs(
-  slugs: Iterable<string>,
-  known?: ReadonlySet<string>,
-  aliases: Readonly<Record<string, string>> = {},
-): string[] {
-  const selection = new Set<string>();
-  for (const value of slugs) {
-    const slug = value.trim();
-    if (!isOrganizationSlug(slug)) continue;
-    const canonical = Object.hasOwn(aliases, slug) ? aliases[slug] : slug;
-    if (known && !known.has(canonical)) continue;
-    selection.add(canonical);
-    if (selection.size === COMPARISON_LIMIT) break;
-  }
-  return [...selection];
-}
-
 export function parseComparisonSlugs(
   search: string,
   known: ReadonlySet<string>,
   aliases?: Readonly<Record<string, string>>,
 ): string[] {
-  const slugs = new URLSearchParams(search).getAll('orgs');
-  return normalizeComparisonSlugs(
-    slugs.flatMap((value) => value.split(',')),
+  return normalizeOrganizationSlugs(
+    readOrganizationSlugs(search) ?? [],
     known,
     aliases,
+    COMPARISON_LIMIT,
   );
 }
 
 export function comparisonPath(slugs: Iterable<string>): string {
-  const selected = normalizeComparisonSlugs(slugs);
+  const selected = normalizeOrganizationSlugs(
+    slugs,
+    undefined,
+    {},
+    COMPARISON_LIMIT,
+  );
   return selected.length
-    ? `${COMPARISON_PATH}?orgs=${selected.join(',')}`
+    ? pathWithOrganizationSlugs(COMPARISON_PATH, selected)
     : COMPARISON_PATH;
-}
-
-export function comparisonShareUrl(
-  origin: string,
-  slugs: Iterable<string>,
-): string {
-  return new URL(comparisonPath(slugs), origin).href;
 }
 
 export function toggleComparison<T extends ComparisonSelection>(
